@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yash Kadam | BTech Artificial Intelligence &amp; Data Science Student</title>
+<meta name="description" content="Portfolio of Yash Kadam, BTech Artificial Intelligence &amp; Data Science student. Full-stack projects with React, Flask and Firebase.">
+<style>
+  :root {
+    --ink: #16213e;
+    --bg: #f2f5fa;
+    --card: #ffffff;
+    --line: #dde3ee;
+    --text: #1c2540;
+    --muted: #5d6786;
+    --accent: #3554e8;
+    --accent-dark: #2842c4;
+    --sun: #f5b942;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    font-family: "Segoe UI", system-ui, -apple-system, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+  }
+  a { color: var(--accent); }
+  .wrap { max-width: 920px; margin: 0 auto; padding: 0 1.25rem; }
+
+  /* top bar */
+  header.bar { background: var(--ink); position: sticky; top: 0; z-index: 5; }
+  header.bar .wrap { display: flex; justify-content: space-between; align-items: center; padding: 0.9rem 1.25rem; }
+  .logo { color: #fff; font-weight: 800; text-decoration: none; }
+  nav a { color: #c9d1ea; text-decoration: none; margin-left: 1.25rem; font-size: 0.95rem; font-weight: 600; }
+  nav a:hover { color: var(--sun); }
+
+  /* hero */
+  .hero { background: linear-gradient(120deg, #0f1b3d, #16213e 50%, #2842c4); color: #fff; padding: 4.5rem 0 4rem; }
+  .hero h1 { font-size: clamp(2.2rem, 6vw, 3.4rem); margin: 0 0 0.4rem; letter-spacing: -1px; }
+  .hero .role { color: var(--sun); font-size: clamp(1.1rem, 3vw, 1.5rem); font-weight: 700; margin: 0 0 1rem; }
+  .hero p.lead { max-width: 52ch; color: #d5dcf2; font-size: 1.1rem; margin: 0 0 1.75rem; }
+  .btn { display: inline-block; padding: 0.7rem 1.3rem; border-radius: 8px; font-weight: 700; text-decoration: none; margin: 0 0.6rem 0.6rem 0; }
+  .btn.primary { background: var(--sun); color: var(--ink); }
+  .btn.ghost { border: 1px solid rgba(255,255,255,.5); color: #fff; }
+  .btn:hover { filter: brightness(1.08); }
+
+  /* sections */
+  section { padding: 3.25rem 0 1rem; }
+  h2 { font-size: 1.6rem; margin: 0 0 1.25rem; }
+  h2::after { content: ""; display: block; width: 48px; height: 4px; background: var(--sun); border-radius: 2px; margin-top: 0.4rem; }
+
+  /* project card */
+  .project { background: var(--card); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; }
+  .project img { width: 100%; display: block; border-bottom: 1px solid var(--line); }
+  .project .body { padding: 1.5rem; }
+  .project h3 { margin: 0 0 0.25rem; font-size: 1.35rem; }
+  .project .sub { color: var(--muted); margin: 0 0 1rem; }
+  .project ul { padding-left: 1.2rem; margin: 0 0 1rem; }
+  .project li { margin-bottom: 0.25rem; }
+  .chips { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 0 0 1.1rem; padding: 0; list-style: none; }
+  .project ul.chips { padding-left: 0; }
+  .chips li { background: #e8edff; color: var(--accent-dark); font-weight: 600; font-size: 0.85rem; padding: 0.3rem 0.8rem; border-radius: 99px; margin: 0; }
+  .links a { display: inline-block; margin-right: 0.6rem; padding: 0.55rem 1.1rem; border-radius: 8px; font-weight: 700; text-decoration: none; border: 1px solid var(--accent); }
+  .links a.fill { background: var(--accent); color: #fff; }
+  .links a:hover { background: var(--accent-dark); color: #fff; }
+  .soon { background: var(--card); border: 1px dashed var(--line); border-radius: 14px; padding: 1.25rem 1.5rem; color: var(--muted); margin-top: 1rem; }
+
+  /* contact + footer */
+  .contact { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 1.5rem; }
+  .contact a { font-weight: 700; margin-right: 1.2rem; display: inline-block; }
+  .contact .row { margin: 0.5rem 0; }
+  footer { text-align: center; color: var(--muted); padding: 2.5rem 1rem; font-size: 0.9rem; }
+
+  @media (max-width: 560px) { nav a { margin-left: 0.8rem; font-size: 0.85rem; } .hero { padding: 3rem 0 2.5rem; } }
+</style>
+</head>
+<body>
+
+<header class="bar">
+  <div class="wrap">
+    <a class="logo" href="#top">Yash Kadam</a>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero" id="top">
+  <div class="wrap">
+    <h1>Yash Kadam</h1>
+    <p class="role">BTech Artificial Intelligence &amp; Data Science Student</p>
+    <p class="lead">I build full-stack web apps and I'm learning to put AI into them. Currently looking for an internship.</p>
+    <a class="btn primary" href="#projects">See my projects</a>
+    <a class="btn ghost" href="#contact">Contact me</a>
+  </div>
+</div>
+
+<main class="wrap">
+
+  <section id="about">
+    <h2>About me</h2>
+    <p>I'm a second-year BTech student in Artificial Intelligence &amp; Data Science at Ajeenkya DY Patil University, Pune. I learn by building: my first full project took me from an empty folder to a live website with login, a database and an AI feature.</p>
+    <p>I want to work as a software engineer, and I'm looking for a paid internship where I can keep building and learning from a real team.</p>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+
+    <article class="project">
+      <!-- Optional: put a screenshot at public/images/dashboard.png and it will show here -->
+      <img src="images/dashboard.png" alt="AI EduTracker dashboard screenshot" onerror="this.style.display='none'">
+      <div class="body">
+        <h3>AI EduTracker</h3>
+        <p class="sub">An AI-powered personal learning companion (college mini project, team lead)</p>
+        <p>A student sets a learning goal and gets a week-by-week roadmap for that exact skill, then checks their understanding with quizzes, confidence ratings and mood check-ins. I designed, built and deployed the whole application.</p>
+        <ul>
+          <li>Secure sign up, login and password reset</li>
+          <li>AI-generated roadmaps, quizzes and follow-up questions, with fallbacks if the AI is unavailable</li>
+          <li>Confidence ratings, mood check-ins, resources and a rule-based chatbot</li>
+          <li>Per-user data in Firestore, protected by security rules</li>
+        </ul>
+        <ul class="chips">
+          <li>React</li><li>Flask</li><li>Firebase</li><li>Python</li><li>Groq API</li><li>REST APIs</li>
+        </ul>
+        <div class="links">
+          <a class="fill" href="https://ai-edutracker.web.app" target="_blank" rel="noopener">Live demo</a>
+          <a href="https://github.com/Yash-kadam01/AI-EduTracker-" target="_blank" rel="noopener">Source code</a>
+        </div>
+      </div>
+    </article>
+
+    <div class="soon">More projects coming soon. I'm building something new right now.</div>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <ul class="chips">
+      <li>Python</li><li>JavaScript</li><li>React</li><li>Flask</li><li>Firebase</li><li>Firestore</li><li>REST APIs</li><li>Git &amp; GitHub</li><li>HTML &amp; CSS</li>
+    </ul>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+           <div class="contact">
+      <p>Want to talk about an internship or a project? Reach me here:</p>
+      <p class="row"><b>Email-</b> <a href="mailto:yashsunilkadam01@gmail.com">yashsunilkadam01@gmail.com</a></p>
+      <p class="row"><b>LinkedIn-</b> <a href="https://www.linkedin.com/in/yash-kadam01" target="_blank" rel="noopener">linkedin.com/in/YOUR_LINKEDIN_ID</a></p>
+      <p class="row"><b>GitHub-</b> <a href="https://github.com/Yash-kadam01" target="_blank" rel="noopener">github.com/YOUR_GITHUB_USERNAME</a></p>
+    </div>
+  </section>
+
+</main>
+
+<footer>&copy; 2026 Yash Kadam</footer>
+
+</body>
+</html>
